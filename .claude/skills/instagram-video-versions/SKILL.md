@@ -21,9 +21,15 @@ python3 $S analyze VIDEO --out <salida>/trabajo --frames 6
 ```
 Devuelve duración, resolución, orientación, si tiene audio, y fotogramas en
 `trabajo/frames/`. **Mira los fotogramas con Read** para entender tema, tono,
-producto, persona, texto en pantalla. Si hay audio y existe `whisper`
-(`pip install openai-whisper`) o similar, transcribe `trabajo/audio_16k.wav`;
-si no, sigue sin transcripción y díselo al usuario.
+producto, persona, texto en pantalla. Si hay audio, transcríbelo con Whisper
+(si falta: `pip install openai-whisper`):
+```bash
+whisper <salida>/trabajo/audio_16k.wav --model base --output_dir <salida>/trabajo \
+  --output_format txt --fp16 False   # añade --language es si sabes el idioma
+```
+Lee `trabajo/audio_16k.txt`: lo que se dice es la mejor fuente de palabras
+clave SEO y del gancho. Si la transcripción falla o sale vacía (solo música),
+sigue con los fotogramas y díselo al usuario.
 
 Si no sabes de qué nicho/idioma/público es la cuenta, o cuál es el objetivo
 (alcance, ventas, seguidores), pregunta brevemente una vez; si el usuario ya dio
