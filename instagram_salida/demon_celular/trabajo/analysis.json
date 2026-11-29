@@ -1,0 +1,47 @@
+{
+  "file": "/root/.claude/uploads/819b218f-e615-59bf-9b6f-61b207ff2f59/428b165c-video_demon_celular.mp4",
+  "width": 720,
+  "height": 1280,
+  "aspect": 0.5625,
+  "orientation": "vertical",
+  "fps": 30.0,
+  "duration": 73.3,
+  "has_audio": true,
+  "video_codec": "h264",
+  "size_mb": 11.88,
+  "frames": [
+    {
+      "t": 4.58,
+      "path": "/home/user/LTE/instagram_salida/demon_celular/trabajo/frames/frame_01_004.58s.jpg"
+    },
+    {
+      "t": 13.74,
+      "path": "/home/user/LTE/instagram_salida/demon_celular/trabajo/frames/frame_02_013.74s.jpg"
+    },
+    {
+      "t": 22.91,
+      "path": "/home/user/LTE/instagram_salida/demon_celular/trabajo/frames/frame_03_022.91s.jpg"
+    },
+    {
+      "t": 32.07,
+      "path": "/home/user/LTE/instagram_salida/demon_celular/trabajo/frames/frame_04_032.07s.jpg"
+    },
+    {
+      "t": 41.23,
+      "path": "/home/user/LTE/instagram_salida/demon_celular/trabajo/frames/frame_05_041.23s.jpg"
+    },
+    {
+      "t": 50.39,
+      "path": "/home/user/LTE/instagram_salida/demon_celular/trabajo/frames/frame_06_050.39s.jpg"
+    },
+    {
+      "t": 59.56,
+      "path": "/home/user/LTE/instagram_salida/demon_celular/trabajo/frames/frame_07_059.56s.jpg"
+    },
+    {
+      "t": 68.72,
+      "path": "/home/user/LTE/instagram_salida/demon_celular/trabajo/frames/frame_08_068.72s.jpg"
+    }
+  ],
+  "audio_wav": "/home/user/LTE/instagram_salida/demon_celular/trabajo/audio_16k.wav"
+}
