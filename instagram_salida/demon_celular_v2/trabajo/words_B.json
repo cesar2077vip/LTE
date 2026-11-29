@@ -1,0 +1,732 @@
+[
+  {
+    "word": "Piensa",
+    "start": 0.098,
+    "end": 0.443
+  },
+  {
+    "word": "en",
+    "start": 0.455,
+    "end": 0.538
+  },
+  {
+    "word": "esto:",
+    "start": 0.55,
+    "end": 0.848
+  },
+  {
+    "word": "llegas",
+    "start": 1.121,
+    "end": 1.443
+  },
+  {
+    "word": "a",
+    "start": 1.455,
+    "end": 1.502
+  },
+  {
+    "word": "casa,",
+    "start": 1.514,
+    "end": 1.895
+  },
+  {
+    "word": "tu",
+    "start": 2.181,
+    "end": 2.288
+  },
+  {
+    "word": "familia",
+    "start": 2.3,
+    "end": 2.717
+  },
+  {
+    "word": "fue",
+    "start": 2.729,
+    "end": 2.871
+  },
+  {
+    "word": "atacada",
+    "start": 2.883,
+    "end": 3.312
+  },
+  {
+    "word": "por",
+    "start": 3.324,
+    "end": 3.479
+  },
+  {
+    "word": "un",
+    "start": 3.49,
+    "end": 3.586
+  },
+  {
+    "word": "demonio…",
+    "start": 3.598,
+    "end": 4.086
+  },
+  {
+    "word": "y",
+    "start": 4.336,
+    "end": 4.431
+  },
+  {
+    "word": "la",
+    "start": 4.443,
+    "end": 4.562
+  },
+  {
+    "word": "única",
+    "start": 4.574,
+    "end": 4.919
+  },
+  {
+    "word": "que",
+    "start": 4.931,
+    "end": 5.062
+  },
+  {
+    "word": "sigue",
+    "start": 5.074,
+    "end": 5.395
+  },
+  {
+    "word": "con",
+    "start": 5.407,
+    "end": 5.598
+  },
+  {
+    "word": "vida",
+    "start": 5.61,
+    "end": 5.871
+  },
+  {
+    "word": "ahora",
+    "start": 5.883,
+    "end": 6.217
+  },
+  {
+    "word": "también",
+    "start": 6.229,
+    "end": 6.633
+  },
+  {
+    "word": "es",
+    "start": 6.645,
+    "end": 6.776
+  },
+  {
+    "word": "un",
+    "start": 6.788,
+    "end": 6.895
+  },
+  {
+    "word": "demonio.",
+    "start": 6.907,
+    "end": 7.407
+  },
+  {
+    "word": "Así",
+    "start": 10.798,
+    "end": 11.131
+  },
+  {
+    "word": "arranca",
+    "start": 11.143,
+    "end": 11.536
+  },
+  {
+    "word": "Demon",
+    "start": 11.548,
+    "end": 11.857
+  },
+  {
+    "word": "Slayer.",
+    "start": 11.869,
+    "end": 12.286
+  },
+  {
+    "word": "Tanjiro",
+    "start": 14.198,
+    "end": 14.638
+  },
+  {
+    "word": "Kamado",
+    "start": 14.65,
+    "end": 15.031
+  },
+  {
+    "word": "es",
+    "start": 15.043,
+    "end": 15.162
+  },
+  {
+    "word": "un",
+    "start": 15.174,
+    "end": 15.293
+  },
+  {
+    "word": "chico",
+    "start": 15.305,
+    "end": 15.602
+  },
+  {
+    "word": "noble",
+    "start": 15.614,
+    "end": 15.948
+  },
+  {
+    "word": "que",
+    "start": 15.96,
+    "end": 16.079
+  },
+  {
+    "word": "vive",
+    "start": 16.09,
+    "end": 16.352
+  },
+  {
+    "word": "con",
+    "start": 16.364,
+    "end": 16.519
+  },
+  {
+    "word": "los",
+    "start": 16.531,
+    "end": 16.626
+  },
+  {
+    "word": "suyos",
+    "start": 16.638,
+    "end": 16.995
+  },
+  {
+    "word": "en",
+    "start": 17.007,
+    "end": 17.079
+  },
+  {
+    "word": "la",
+    "start": 17.09,
+    "end": 17.15
+  },
+  {
+    "word": "montaña.",
+    "start": 17.162,
+    "end": 17.71
+  },
+  {
+    "word": "Una",
+    "start": 20.038,
+    "end": 20.252
+  },
+  {
+    "word": "tarde",
+    "start": 20.264,
+    "end": 20.549
+  },
+  {
+    "word": "vuelve",
+    "start": 20.561,
+    "end": 20.871
+  },
+  {
+    "word": "y",
+    "start": 20.883,
+    "end": 20.99
+  },
+  {
+    "word": "encuentra",
+    "start": 21.002,
+    "end": 21.43
+  },
+  {
+    "word": "el",
+    "start": 21.442,
+    "end": 21.502
+  },
+  {
+    "word": "desastre.",
+    "start": 21.514,
+    "end": 22.061
+  },
+  {
+    "word": "Nezuko",
+    "start": 23.578,
+    "end": 24.006
+  },
+  {
+    "word": "sobrevivió,",
+    "start": 24.018,
+    "end": 24.637
+  },
+  {
+    "word": "pero",
+    "start": 24.899,
+    "end": 25.101
+  },
+  {
+    "word": "ya",
+    "start": 25.113,
+    "end": 25.256
+  },
+  {
+    "word": "no",
+    "start": 25.268,
+    "end": 25.399
+  },
+  {
+    "word": "es",
+    "start": 25.411,
+    "end": 25.542
+  },
+  {
+    "word": "humana.",
+    "start": 25.554,
+    "end": 25.97
+  },
+  {
+    "word": "Ahí",
+    "start": 27.698,
+    "end": 27.96
+  },
+  {
+    "word": "llega",
+    "start": 27.971,
+    "end": 28.257
+  },
+  {
+    "word": "Giyu",
+    "start": 28.269,
+    "end": 28.543
+  },
+  {
+    "word": "Tomioka,",
+    "start": 28.555,
+    "end": 29.055
+  },
+  {
+    "word": "un",
+    "start": 29.364,
+    "end": 29.46
+  },
+  {
+    "word": "cazador",
+    "start": 29.471,
+    "end": 29.876
+  },
+  {
+    "word": "experto,",
+    "start": 29.888,
+    "end": 30.436
+  },
+  {
+    "word": "y",
+    "start": 30.698,
+    "end": 30.769
+  },
+  {
+    "word": "se",
+    "start": 30.781,
+    "end": 30.924
+  },
+  {
+    "word": "da",
+    "start": 30.936,
+    "end": 31.055
+  },
+  {
+    "word": "cuenta",
+    "start": 31.067,
+    "end": 31.376
+  },
+  {
+    "word": "de",
+    "start": 31.388,
+    "end": 31.519
+  },
+  {
+    "word": "algo",
+    "start": 31.531,
+    "end": 31.781
+  },
+  {
+    "word": "único.",
+    "start": 31.793,
+    "end": 32.269
+  },
+  {
+    "word": "Nezuko",
+    "start": 34.238,
+    "end": 34.702
+  },
+  {
+    "word": "conserva",
+    "start": 34.714,
+    "end": 35.19
+  },
+  {
+    "word": "su",
+    "start": 35.202,
+    "end": 35.345
+  },
+  {
+    "word": "corazón",
+    "start": 35.357,
+    "end": 35.773
+  },
+  {
+    "word": "humano.",
+    "start": 35.785,
+    "end": 36.19
+  },
+  {
+    "word": "Tanjiro",
+    "start": 37.338,
+    "end": 37.766
+  },
+  {
+    "word": "se",
+    "start": 37.778,
+    "end": 37.897
+  },
+  {
+    "word": "vuelve",
+    "start": 37.909,
+    "end": 38.183
+  },
+  {
+    "word": "cazador",
+    "start": 38.195,
+    "end": 38.659
+  },
+  {
+    "word": "con",
+    "start": 38.671,
+    "end": 38.85
+  },
+  {
+    "word": "una",
+    "start": 38.861,
+    "end": 39.028
+  },
+  {
+    "word": "meta:",
+    "start": 39.04,
+    "end": 39.385
+  },
+  {
+    "word": "encontrar",
+    "start": 39.611,
+    "end": 40.183
+  },
+  {
+    "word": "la",
+    "start": 40.195,
+    "end": 40.302
+  },
+  {
+    "word": "cura",
+    "start": 40.314,
+    "end": 40.611
+  },
+  {
+    "word": "para",
+    "start": 40.623,
+    "end": 40.826
+  },
+  {
+    "word": "su",
+    "start": 40.838,
+    "end": 40.945
+  },
+  {
+    "word": "hermana.",
+    "start": 40.957,
+    "end": 41.397
+  },
+  {
+    "word": "Domina",
+    "start": 43.378,
+    "end": 43.759
+  },
+  {
+    "word": "la",
+    "start": 43.77,
+    "end": 43.878
+  },
+  {
+    "word": "técnica",
+    "start": 43.89,
+    "end": 44.318
+  },
+  {
+    "word": "de",
+    "start": 44.33,
+    "end": 44.425
+  },
+  {
+    "word": "respiración",
+    "start": 44.437,
+    "end": 45.032
+  },
+  {
+    "word": "y",
+    "start": 45.044,
+    "end": 45.104
+  },
+  {
+    "word": "conoce",
+    "start": 45.116,
+    "end": 45.52
+  },
+  {
+    "word": "a",
+    "start": 45.532,
+    "end": 45.556
+  },
+  {
+    "word": "Zenitsu",
+    "start": 45.568,
+    "end": 46.068
+  },
+  {
+    "word": "e",
+    "start": 46.08,
+    "end": 46.163
+  },
+  {
+    "word": "Inosuke.",
+    "start": 46.175,
+    "end": 46.759
+  },
+  {
+    "word": "Dos",
+    "start": 48.418,
+    "end": 48.68
+  },
+  {
+    "word": "aliados",
+    "start": 48.691,
+    "end": 49.12
+  },
+  {
+    "word": "tan",
+    "start": 49.132,
+    "end": 49.31
+  },
+  {
+    "word": "raros",
+    "start": 49.322,
+    "end": 49.62
+  },
+  {
+    "word": "como",
+    "start": 49.632,
+    "end": 49.846
+  },
+  {
+    "word": "leales.",
+    "start": 49.858,
+    "end": 50.382
+  },
+  {
+    "word": "Pero",
+    "start": 52.178,
+    "end": 52.416
+  },
+  {
+    "word": "hay",
+    "start": 52.428,
+    "end": 52.582
+  },
+  {
+    "word": "alguien",
+    "start": 52.594,
+    "end": 52.904
+  },
+  {
+    "word": "mucho",
+    "start": 52.916,
+    "end": 53.225
+  },
+  {
+    "word": "peor.",
+    "start": 53.237,
+    "end": 53.654
+  },
+  {
+    "word": "Muzan",
+    "start": 55.158,
+    "end": 55.55
+  },
+  {
+    "word": "Kibutsuji,",
+    "start": 55.562,
+    "end": 56.3
+  },
+  {
+    "word": "el",
+    "start": 56.574,
+    "end": 56.693
+  },
+  {
+    "word": "primer",
+    "start": 56.705,
+    "end": 57.027
+  },
+  {
+    "word": "demonio.",
+    "start": 57.039,
+    "end": 57.562
+  },
+  {
+    "word": "Demon",
+    "start": 58.698,
+    "end": 59.019
+  },
+  {
+    "word": "Slayer",
+    "start": 59.031,
+    "end": 59.495
+  },
+  {
+    "word": "va",
+    "start": 59.507,
+    "end": 59.614
+  },
+  {
+    "word": "más",
+    "start": 59.626,
+    "end": 59.876
+  },
+  {
+    "word": "allá",
+    "start": 59.888,
+    "end": 60.09
+  },
+  {
+    "word": "de",
+    "start": 60.102,
+    "end": 60.209
+  },
+  {
+    "word": "las",
+    "start": 60.221,
+    "end": 60.364
+  },
+  {
+    "word": "peleas:",
+    "start": 60.376,
+    "end": 60.852
+  },
+  {
+    "word": "es",
+    "start": 61.102,
+    "end": 61.257
+  },
+  {
+    "word": "familia,",
+    "start": 61.269,
+    "end": 61.757
+  },
+  {
+    "word": "sacrificio",
+    "start": 61.995,
+    "end": 62.686
+  },
+  {
+    "word": "y",
+    "start": 62.698,
+    "end": 62.769
+  },
+  {
+    "word": "no",
+    "start": 62.781,
+    "end": 62.971
+  },
+  {
+    "word": "rendirse.",
+    "start": 62.983,
+    "end": 63.579
+  },
+  {
+    "word": "Tanjiro",
+    "start": 64.698,
+    "end": 65.138
+  },
+  {
+    "word": "jamás",
+    "start": 65.15,
+    "end": 65.495
+  },
+  {
+    "word": "abandona",
+    "start": 65.507,
+    "end": 65.983
+  },
+  {
+    "word": "a",
+    "start": 65.995,
+    "end": 66.031
+  },
+  {
+    "word": "su",
+    "start": 66.043,
+    "end": 66.15
+  },
+  {
+    "word": "hermana.",
+    "start": 66.162,
+    "end": 66.602
+  },
+  {
+    "word": "¿Y",
+    "start": 68.466,
+    "end": 68.571
+  },
+  {
+    "word": "tu",
+    "start": 68.582,
+    "end": 68.687
+  },
+  {
+    "word": "personaje",
+    "start": 68.698,
+    "end": 69.192
+  },
+  {
+    "word": "favorito",
+    "start": 69.203,
+    "end": 69.613
+  },
+  {
+    "word": "cuál",
+    "start": 69.623,
+    "end": 69.834
+  },
+  {
+    "word": "es?",
+    "start": 69.844,
+    "end": 70.107
+  },
+  {
+    "word": "Escríbelo",
+    "start": 71.008,
+    "end": 71.557
+  },
+  {
+    "word": "en",
+    "start": 71.568,
+    "end": 71.622
+  },
+  {
+    "word": "los",
+    "start": 71.632,
+    "end": 71.74
+  },
+  {
+    "word": "comentarios.",
+    "start": 71.751,
+    "end": 72.461
+  }
+]

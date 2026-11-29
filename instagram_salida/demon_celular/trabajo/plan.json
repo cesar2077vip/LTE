@@ -1,0 +1,17 @@
+{
+  "hook_text_seconds": 3,
+  "versions": [
+    {"id": "A", "name": "reel_completo", "format": "reel", "fit": "auto", "start": 0, "duration": null, "speed": 1.0, "hook_text": "",
+     "objetivo": "Control: video completo 9:16 sin texto extra"},
+    {"id": "B", "name": "reel_hook_texto", "format": "reel", "fit": "auto", "start": 0, "duration": null, "speed": 1.0,
+     "hook_text": "¿Y si tu hermana fuera un demonio?",
+     "objetivo": "Gancho visual: pregunta en pantalla los primeros 3 s"},
+    {"id": "C", "name": "reel_corto_cliffhanger", "format": "reel", "fit": "auto", "start": 0, "duration": 27.72, "speed": 1.0, "hook_text": "",
+     "objetivo": "Duración: corte de 28 s que termina en 'ahora es una demonio' (cliffhanger, pide parte 2)"},
+    {"id": "D", "name": "reel_rapido", "format": "reel", "fit": "auto", "start": 0, "duration": null, "speed": 1.15,
+     "hook_text": "Demon Slayer explicado en 1 minuto",
+     "objetivo": "Ritmo x1.15 (~64 s) + gancho de promesa"},
+    {"id": "E", "name": "feed_4x5", "format": "feed", "fit": "blur", "start": 0, "duration": null, "speed": 1.0, "hook_text": "",
+     "objetivo": "Formato feed 4:5 con fondo difuminado (no recorta los subtítulos)"}
+  ]
+}

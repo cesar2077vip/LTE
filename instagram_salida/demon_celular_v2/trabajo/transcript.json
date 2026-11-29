@@ -1,0 +1,873 @@
+{
+  "language": "es",
+  "text": "Imagina volver a casa y descubrir que un demonio atacó a toda tu familia y que la única sobreviviente se convirtió en demonio. Esta es la historia de Demon Slayer. Tanjiro Kamado es un joven de buen corazón que vive con su familia en las montañas. Un día regresa a casa y descubre la tragedia. Sólo queda su hermana Nezuko, pero ahora es una demonio. Entonces aparece Giyu Tomioka, un poderoso cazador que descubre algo increíble. Nezuko todavía tiene sentimientos humanos. Tanjiro decide convertirse en cazador para encontrar una cura y salvarlo. Aprende la técnica de respiración y conoce a Zenitsu e Inosuke. Dos compañeros muy diferentes que se vuelven sus aliados. Pero detrás de todo hay un enemigo más peligroso. Musan Kibutsuji, el primer demonio. Demon Slayer no es solo peleas, es amor familiar, sacrificio y perseverancia. Tanjiro nunca deja de luchar por su hermana. ¿Y tú? ¿Cuál es tu personaje favorito? Déjalo en los comentarios.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.3,
+      "text": "Imagina volver a casa y descubrir que un demonio atacó a toda tu familia"
+    },
+    {
+      "start": 6.3,
+      "end": 10.66,
+      "text": "y que la única sobreviviente se convirtió en demonio."
+    },
+    {
+      "start": 10.7,
+      "end": 13.86,
+      "text": "Esta es la historia de Demon Slayer."
+    },
+    {
+      "start": 14.1,
+      "end": 19.82,
+      "text": "Tanjiro Kamado es un joven de buen corazón que vive con su familia en las montañas."
+    },
+    {
+      "start": 19.94,
+      "end": 23.34,
+      "text": "Un día regresa a casa y descubre la tragedia."
+    },
+    {
+      "start": 23.48,
+      "end": 27.6,
+      "text": "Sólo queda su hermana Nezuko, pero ahora es una demonio."
+    },
+    {
+      "start": 27.6,
+      "end": 33.96,
+      "text": "Entonces aparece Giyu Tomioka, un poderoso cazador que descubre algo increíble."
+    },
+    {
+      "start": 34.14,
+      "end": 36.88,
+      "text": "Nezuko todavía tiene sentimientos humanos."
+    },
+    {
+      "start": 37.24,
+      "end": 42.92,
+      "text": "Tanjiro decide convertirse en cazador para encontrar una cura y salvarlo."
+    },
+    {
+      "start": 43.28,
+      "end": 48.1,
+      "text": "Aprende la técnica de respiración y conoce a Zenitsu e Inosuke."
+    },
+    {
+      "start": 48.32,
+      "end": 51.78,
+      "text": "Dos compañeros muy diferentes que se vuelven sus aliados."
+    },
+    {
+      "start": 52.08,
+      "end": 55.06,
+      "text": "Pero detrás de todo hay un enemigo más peligroso."
+    },
+    {
+      "start": 55.06,
+      "end": 58.6,
+      "text": "Musan Kibutsuji, el primer demonio."
+    },
+    {
+      "start": 58.6,
+      "end": 64.4,
+      "text": "Demon Slayer no es solo peleas, es amor familiar, sacrificio y perseverancia."
+    },
+    {
+      "start": 64.6,
+      "end": 68.2,
+      "text": "Tanjiro nunca deja de luchar por su hermana."
+    },
+    {
+      "start": 68.38,
+      "end": 72.32,
+      "text": "¿Y tú? ¿Cuál es tu personaje favorito? Déjalo en los comentarios."
+    }
+  ],
+  "words": [
+    {
+      "word": "Imagina",
+      "start": 0.0,
+      "end": 0.84
+    },
+    {
+      "word": "volver",
+      "start": 0.84,
+      "end": 1.4
+    },
+    {
+      "word": "a",
+      "start": 1.4,
+      "end": 1.64
+    },
+    {
+      "word": "casa",
+      "start": 1.64,
+      "end": 2.0
+    },
+    {
+      "word": "y",
+      "start": 2.0,
+      "end": 2.4
+    },
+    {
+      "word": "descubrir",
+      "start": 2.4,
+      "end": 3.12
+    },
+    {
+      "word": "que",
+      "start": 3.12,
+      "end": 3.4
+    },
+    {
+      "word": "un",
+      "start": 3.4,
+      "end": 3.66
+    },
+    {
+      "word": "demonio",
+      "start": 3.66,
+      "end": 4.28
+    },
+    {
+      "word": "atacó",
+      "start": 4.28,
+      "end": 5.04
+    },
+    {
+      "word": "a",
+      "start": 5.04,
+      "end": 5.26
+    },
+    {
+      "word": "toda",
+      "start": 5.26,
+      "end": 5.56
+    },
+    {
+      "word": "tu",
+      "start": 5.56,
+      "end": 5.82
+    },
+    {
+      "word": "familia",
+      "start": 5.82,
+      "end": 6.3
+    },
+    {
+      "word": "y",
+      "start": 6.3,
+      "end": 6.64
+    },
+    {
+      "word": "que",
+      "start": 6.64,
+      "end": 6.82
+    },
+    {
+      "word": "la",
+      "start": 6.82,
+      "end": 7.0
+    },
+    {
+      "word": "única",
+      "start": 7.0,
+      "end": 7.36
+    },
+    {
+      "word": "sobreviviente",
+      "start": 7.36,
+      "end": 8.38
+    },
+    {
+      "word": "se",
+      "start": 8.38,
+      "end": 8.78
+    },
+    {
+      "word": "convirtió",
+      "start": 8.78,
+      "end": 9.6
+    },
+    {
+      "word": "en",
+      "start": 9.6,
+      "end": 9.98
+    },
+    {
+      "word": "demonio.",
+      "start": 9.98,
+      "end": 10.66
+    },
+    {
+      "word": "Esta",
+      "start": 10.7,
+      "end": 11.14
+    },
+    {
+      "word": "es",
+      "start": 11.14,
+      "end": 11.54
+    },
+    {
+      "word": "la",
+      "start": 11.54,
+      "end": 11.66
+    },
+    {
+      "word": "historia",
+      "start": 11.66,
+      "end": 12.12
+    },
+    {
+      "word": "de",
+      "start": 12.12,
+      "end": 12.64
+    },
+    {
+      "word": "Demon",
+      "start": 12.64,
+      "end": 13.16
+    },
+    {
+      "word": "Slayer.",
+      "start": 13.16,
+      "end": 13.86
+    },
+    {
+      "word": "Tanjiro",
+      "start": 14.1,
+      "end": 14.56
+    },
+    {
+      "word": "Kamado",
+      "start": 14.56,
+      "end": 15.08
+    },
+    {
+      "word": "es",
+      "start": 15.08,
+      "end": 15.34
+    },
+    {
+      "word": "un",
+      "start": 15.34,
+      "end": 15.48
+    },
+    {
+      "word": "joven",
+      "start": 15.48,
+      "end": 15.86
+    },
+    {
+      "word": "de",
+      "start": 15.86,
+      "end": 16.04
+    },
+    {
+      "word": "buen",
+      "start": 16.04,
+      "end": 16.24
+    },
+    {
+      "word": "corazón",
+      "start": 16.24,
+      "end": 16.84
+    },
+    {
+      "word": "que",
+      "start": 16.84,
+      "end": 17.24
+    },
+    {
+      "word": "vive",
+      "start": 17.24,
+      "end": 17.46
+    },
+    {
+      "word": "con",
+      "start": 17.46,
+      "end": 17.74
+    },
+    {
+      "word": "su",
+      "start": 17.74,
+      "end": 17.92
+    },
+    {
+      "word": "familia",
+      "start": 17.92,
+      "end": 18.38
+    },
+    {
+      "word": "en",
+      "start": 18.38,
+      "end": 18.86
+    },
+    {
+      "word": "las",
+      "start": 18.86,
+      "end": 19.04
+    },
+    {
+      "word": "montañas.",
+      "start": 19.04,
+      "end": 19.82
+    },
+    {
+      "word": "Un",
+      "start": 19.94,
+      "end": 20.12
+    },
+    {
+      "word": "día",
+      "start": 20.12,
+      "end": 20.4
+    },
+    {
+      "word": "regresa",
+      "start": 20.4,
+      "end": 21.14
+    },
+    {
+      "word": "a",
+      "start": 21.14,
+      "end": 21.28
+    },
+    {
+      "word": "casa",
+      "start": 21.28,
+      "end": 21.56
+    },
+    {
+      "word": "y",
+      "start": 21.56,
+      "end": 21.9
+    },
+    {
+      "word": "descubre",
+      "start": 21.9,
+      "end": 22.48
+    },
+    {
+      "word": "la",
+      "start": 22.48,
+      "end": 22.74
+    },
+    {
+      "word": "tragedia.",
+      "start": 22.74,
+      "end": 23.34
+    },
+    {
+      "word": "Sólo",
+      "start": 23.48,
+      "end": 23.68
+    },
+    {
+      "word": "queda",
+      "start": 23.68,
+      "end": 24.04
+    },
+    {
+      "word": "su",
+      "start": 24.04,
+      "end": 24.38
+    },
+    {
+      "word": "hermana",
+      "start": 24.38,
+      "end": 24.76
+    },
+    {
+      "word": "Nezuko,",
+      "start": 24.76,
+      "end": 25.48
+    },
+    {
+      "word": "pero",
+      "start": 25.74,
+      "end": 25.88
+    },
+    {
+      "word": "ahora",
+      "start": 25.88,
+      "end": 26.24
+    },
+    {
+      "word": "es",
+      "start": 26.24,
+      "end": 26.54
+    },
+    {
+      "word": "una",
+      "start": 26.54,
+      "end": 26.76
+    },
+    {
+      "word": "demonio.",
+      "start": 26.76,
+      "end": 27.6
+    },
+    {
+      "word": "Entonces",
+      "start": 27.6,
+      "end": 28.1
+    },
+    {
+      "word": "aparece",
+      "start": 28.1,
+      "end": 28.88
+    },
+    {
+      "word": "Giyu",
+      "start": 28.88,
+      "end": 29.58
+    },
+    {
+      "word": "Tomioka,",
+      "start": 29.58,
+      "end": 30.2
+    },
+    {
+      "word": "un",
+      "start": 30.42,
+      "end": 30.54
+    },
+    {
+      "word": "poderoso",
+      "start": 30.54,
+      "end": 31.22
+    },
+    {
+      "word": "cazador",
+      "start": 31.22,
+      "end": 31.86
+    },
+    {
+      "word": "que",
+      "start": 31.86,
+      "end": 32.08
+    },
+    {
+      "word": "descubre",
+      "start": 32.08,
+      "end": 32.62
+    },
+    {
+      "word": "algo",
+      "start": 32.62,
+      "end": 33.06
+    },
+    {
+      "word": "increíble.",
+      "start": 33.06,
+      "end": 33.96
+    },
+    {
+      "word": "Nezuko",
+      "start": 34.14,
+      "end": 34.46
+    },
+    {
+      "word": "todavía",
+      "start": 34.46,
+      "end": 34.9
+    },
+    {
+      "word": "tiene",
+      "start": 34.9,
+      "end": 35.38
+    },
+    {
+      "word": "sentimientos",
+      "start": 35.38,
+      "end": 36.36
+    },
+    {
+      "word": "humanos.",
+      "start": 36.36,
+      "end": 36.88
+    },
+    {
+      "word": "Tanjiro",
+      "start": 37.24,
+      "end": 37.74
+    },
+    {
+      "word": "decide",
+      "start": 37.74,
+      "end": 38.22
+    },
+    {
+      "word": "convertirse",
+      "start": 38.22,
+      "end": 39.4
+    },
+    {
+      "word": "en",
+      "start": 39.4,
+      "end": 39.76
+    },
+    {
+      "word": "cazador",
+      "start": 39.76,
+      "end": 40.3
+    },
+    {
+      "word": "para",
+      "start": 40.3,
+      "end": 40.62
+    },
+    {
+      "word": "encontrar",
+      "start": 40.62,
+      "end": 41.12
+    },
+    {
+      "word": "una",
+      "start": 41.12,
+      "end": 41.52
+    },
+    {
+      "word": "cura",
+      "start": 41.52,
+      "end": 42.04
+    },
+    {
+      "word": "y",
+      "start": 42.04,
+      "end": 42.22
+    },
+    {
+      "word": "salvarlo.",
+      "start": 42.22,
+      "end": 42.92
+    },
+    {
+      "word": "Aprende",
+      "start": 43.28,
+      "end": 43.84
+    },
+    {
+      "word": "la",
+      "start": 43.84,
+      "end": 44.12
+    },
+    {
+      "word": "técnica",
+      "start": 44.12,
+      "end": 44.54
+    },
+    {
+      "word": "de",
+      "start": 44.54,
+      "end": 45.02
+    },
+    {
+      "word": "respiración",
+      "start": 45.02,
+      "end": 45.74
+    },
+    {
+      "word": "y",
+      "start": 45.74,
+      "end": 46.0
+    },
+    {
+      "word": "conoce",
+      "start": 46.0,
+      "end": 46.48
+    },
+    {
+      "word": "a",
+      "start": 46.48,
+      "end": 46.78
+    },
+    {
+      "word": "Zenitsu",
+      "start": 46.78,
+      "end": 47.2
+    },
+    {
+      "word": "e",
+      "start": 47.2,
+      "end": 47.56
+    },
+    {
+      "word": "Inosuke.",
+      "start": 47.56,
+      "end": 48.1
+    },
+    {
+      "word": "Dos",
+      "start": 48.32,
+      "end": 48.46
+    },
+    {
+      "word": "compañeros",
+      "start": 48.46,
+      "end": 49.02
+    },
+    {
+      "word": "muy",
+      "start": 49.02,
+      "end": 49.32
+    },
+    {
+      "word": "diferentes",
+      "start": 49.32,
+      "end": 49.88
+    },
+    {
+      "word": "que",
+      "start": 49.88,
+      "end": 50.28
+    },
+    {
+      "word": "se",
+      "start": 50.28,
+      "end": 50.44
+    },
+    {
+      "word": "vuelven",
+      "start": 50.44,
+      "end": 50.84
+    },
+    {
+      "word": "sus",
+      "start": 50.84,
+      "end": 51.2
+    },
+    {
+      "word": "aliados.",
+      "start": 51.2,
+      "end": 51.78
+    },
+    {
+      "word": "Pero",
+      "start": 52.08,
+      "end": 52.12
+    },
+    {
+      "word": "detrás",
+      "start": 52.12,
+      "end": 52.5
+    },
+    {
+      "word": "de",
+      "start": 52.5,
+      "end": 52.66
+    },
+    {
+      "word": "todo",
+      "start": 52.66,
+      "end": 52.94
+    },
+    {
+      "word": "hay",
+      "start": 52.94,
+      "end": 53.28
+    },
+    {
+      "word": "un",
+      "start": 53.28,
+      "end": 53.44
+    },
+    {
+      "word": "enemigo",
+      "start": 53.44,
+      "end": 53.86
+    },
+    {
+      "word": "más",
+      "start": 53.86,
+      "end": 54.26
+    },
+    {
+      "word": "peligroso.",
+      "start": 54.26,
+      "end": 55.06
+    },
+    {
+      "word": "Musan",
+      "start": 55.06,
+      "end": 55.58
+    },
+    {
+      "word": "Kibutsuji,",
+      "start": 55.58,
+      "end": 56.8
+    },
+    {
+      "word": "el",
+      "start": 56.94,
+      "end": 57.08
+    },
+    {
+      "word": "primer",
+      "start": 57.08,
+      "end": 57.6
+    },
+    {
+      "word": "demonio.",
+      "start": 57.6,
+      "end": 58.6
+    },
+    {
+      "word": "Demon",
+      "start": 58.6,
+      "end": 58.96
+    },
+    {
+      "word": "Slayer",
+      "start": 58.96,
+      "end": 59.58
+    },
+    {
+      "word": "no",
+      "start": 59.58,
+      "end": 59.96
+    },
+    {
+      "word": "es",
+      "start": 59.96,
+      "end": 60.2
+    },
+    {
+      "word": "solo",
+      "start": 60.2,
+      "end": 60.62
+    },
+    {
+      "word": "peleas,",
+      "start": 60.62,
+      "end": 61.28
+    },
+    {
+      "word": "es",
+      "start": 61.38,
+      "end": 61.54
+    },
+    {
+      "word": "amor",
+      "start": 61.54,
+      "end": 61.72
+    },
+    {
+      "word": "familiar,",
+      "start": 61.72,
+      "end": 62.32
+    },
+    {
+      "word": "sacrificio",
+      "start": 62.58,
+      "end": 63.36
+    },
+    {
+      "word": "y",
+      "start": 63.36,
+      "end": 63.5
+    },
+    {
+      "word": "perseverancia.",
+      "start": 63.5,
+      "end": 64.4
+    },
+    {
+      "word": "Tanjiro",
+      "start": 64.6,
+      "end": 65.16
+    },
+    {
+      "word": "nunca",
+      "start": 65.16,
+      "end": 65.58
+    },
+    {
+      "word": "deja",
+      "start": 65.58,
+      "end": 66.2
+    },
+    {
+      "word": "de",
+      "start": 66.2,
+      "end": 66.5
+    },
+    {
+      "word": "luchar",
+      "start": 66.5,
+      "end": 66.86
+    },
+    {
+      "word": "por",
+      "start": 66.86,
+      "end": 67.24
+    },
+    {
+      "word": "su",
+      "start": 67.24,
+      "end": 67.54
+    },
+    {
+      "word": "hermana.",
+      "start": 67.54,
+      "end": 68.2
+    },
+    {
+      "word": "¿Y",
+      "start": 68.38,
+      "end": 68.5
+    },
+    {
+      "word": "tú?",
+      "start": 68.5,
+      "end": 68.68
+    },
+    {
+      "word": "¿Cuál",
+      "start": 68.88,
+      "end": 69.08
+    },
+    {
+      "word": "es",
+      "start": 69.08,
+      "end": 69.18
+    },
+    {
+      "word": "tu",
+      "start": 69.18,
+      "end": 69.28
+    },
+    {
+      "word": "personaje",
+      "start": 69.28,
+      "end": 69.8
+    },
+    {
+      "word": "favorito?",
+      "start": 69.8,
+      "end": 70.76
+    },
+    {
+      "word": "Déjalo",
+      "start": 70.92,
+      "end": 71.32
+    },
+    {
+      "word": "en",
+      "start": 71.32,
+      "end": 71.56
+    },
+    {
+      "word": "los",
+      "start": 71.56,
+      "end": 71.68
+    },
+    {
+      "word": "comentarios.",
+      "start": 71.68,
+      "end": 72.32
+    }
+  ]
+}

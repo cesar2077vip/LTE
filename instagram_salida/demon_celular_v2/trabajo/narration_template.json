@@ -1,0 +1,172 @@
+[
+  {
+    "i": 0,
+    "start": 0.0,
+    "end": 10.66,
+    "window_end": 10.7,
+    "window": 10.7,
+    "chars": 126,
+    "original": "Imagina volver a casa y descubrir que un demonio atacó a toda tu familia y que la única sobreviviente se convirtió en demonio.",
+    "text": ""
+  },
+  {
+    "i": 1,
+    "start": 10.7,
+    "end": 13.86,
+    "window_end": 14.1,
+    "window": 3.4,
+    "chars": 36,
+    "original": "Esta es la historia de Demon Slayer.",
+    "text": ""
+  },
+  {
+    "i": 2,
+    "start": 14.1,
+    "end": 19.82,
+    "window_end": 19.94,
+    "window": 5.84,
+    "chars": 83,
+    "original": "Tanjiro Kamado es un joven de buen corazón que vive con su familia en las montañas.",
+    "text": ""
+  },
+  {
+    "i": 3,
+    "start": 19.94,
+    "end": 23.34,
+    "window_end": 23.48,
+    "window": 3.54,
+    "chars": 45,
+    "original": "Un día regresa a casa y descubre la tragedia.",
+    "text": ""
+  },
+  {
+    "i": 4,
+    "start": 23.48,
+    "end": 27.6,
+    "window_end": 27.6,
+    "window": 4.12,
+    "chars": 56,
+    "original": "Sólo queda su hermana Nezuko, pero ahora es una demonio.",
+    "text": ""
+  },
+  {
+    "i": 5,
+    "start": 27.6,
+    "end": 33.96,
+    "window_end": 34.14,
+    "window": 6.54,
+    "chars": 79,
+    "original": "Entonces aparece Giyu Tomioka, un poderoso cazador que descubre algo increíble.",
+    "text": ""
+  },
+  {
+    "i": 6,
+    "start": 34.14,
+    "end": 36.88,
+    "window_end": 37.24,
+    "window": 3.1,
+    "chars": 42,
+    "original": "Nezuko todavía tiene sentimientos humanos.",
+    "text": ""
+  },
+  {
+    "i": 7,
+    "start": 37.24,
+    "end": 42.92,
+    "window_end": 43.28,
+    "window": 6.04,
+    "chars": 73,
+    "original": "Tanjiro decide convertirse en cazador para encontrar una cura y salvarlo.",
+    "text": ""
+  },
+  {
+    "i": 8,
+    "start": 43.28,
+    "end": 48.1,
+    "window_end": 48.32,
+    "window": 5.04,
+    "chars": 63,
+    "original": "Aprende la técnica de respiración y conoce a Zenitsu e Inosuke.",
+    "text": ""
+  },
+  {
+    "i": 9,
+    "start": 48.32,
+    "end": 51.78,
+    "window_end": 52.08,
+    "window": 3.76,
+    "chars": 57,
+    "original": "Dos compañeros muy diferentes que se vuelven sus aliados.",
+    "text": ""
+  },
+  {
+    "i": 10,
+    "start": 52.08,
+    "end": 55.06,
+    "window_end": 55.06,
+    "window": 2.98,
+    "chars": 49,
+    "original": "Pero detrás de todo hay un enemigo más peligroso.",
+    "text": ""
+  },
+  {
+    "i": 11,
+    "start": 55.06,
+    "end": 58.6,
+    "window_end": 58.6,
+    "window": 3.54,
+    "chars": 35,
+    "original": "Musan Kibutsuji, el primer demonio.",
+    "text": ""
+  },
+  {
+    "i": 12,
+    "start": 58.6,
+    "end": 64.4,
+    "window_end": 64.6,
+    "window": 6.0,
+    "chars": 77,
+    "original": "Demon Slayer no es solo peleas, es amor familiar, sacrificio y perseverancia.",
+    "text": ""
+  },
+  {
+    "i": 13,
+    "start": 64.6,
+    "end": 68.2,
+    "window_end": 68.38,
+    "window": 3.78,
+    "chars": 44,
+    "original": "Tanjiro nunca deja de luchar por su hermana.",
+    "text": ""
+  },
+  {
+    "i": 14,
+    "start": 68.38,
+    "end": 68.68,
+    "window_end": 68.88,
+    "window": 0.5,
+    "chars": 6,
+    "original": "¿Y tú?",
+    "text": ""
+  },
+  {
+    "i": 15,
+    "start": 68.88,
+    "end": 70.76,
+    "window_end": 70.92,
+    "window": 2.04,
+    "chars": 31,
+    "original": "¿Cuál es tu personaje favorito?",
+    "text": ""
+  },
+  {
+    "i": 16,
+    "start": 70.92,
+    "end": 72.32,
+    "window_end": 73.3,
+    "window": 2.38,
+    "chars": 26,
+    "original": "Déjalo en los comentarios.",
+    "text": ""
+  }
+]
