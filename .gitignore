@@ -1,6 +1,10 @@
 # Salidas pesadas de la skill instagram-video-versions
 instagram_salida/**/*.mp4
 instagram_salida/**/*.wav
+instagram_salida/**/*.mp3
+instagram_salida/**/*.raw
+instagram_salida/**/trabajo/sep/
 instagram_salida/**/trabajo/frames/
 instagram_salida/**/trabajo/*.jpg
+instagram_salida/**/.tmp/
 __pycache__/

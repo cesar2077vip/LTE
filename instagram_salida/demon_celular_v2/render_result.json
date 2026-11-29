@@ -1,0 +1,537 @@
+{
+  "source": {
+    "file": "/root/.claude/uploads/819b218f-e615-59bf-9b6f-61b207ff2f59/428b165c-video_demon_celular.mp4",
+    "width": 720,
+    "height": 1280,
+    "aspect": 0.5625,
+    "orientation": "vertical",
+    "fps": 30.0,
+    "duration": 73.3,
+    "has_audio": true,
+    "video_codec": "h264",
+    "size_mb": 11.88
+  },
+  "versions": [
+    {
+      "id": "A",
+      "name": "voz_original_karaoke",
+      "format": "reel",
+      "motion": "zoom_in",
+      "grade": "none",
+      "hook": {
+        "text": "¿Tu familia, atacada por un demonio?",
+        "anim": "pop",
+        "style": "yellow_box",
+        "position": "top",
+        "seconds": 3
+      },
+      "subs": {
+        "style": "karaoke",
+        "position": "lower"
+      },
+      "narration": {
+        "mode": "original"
+      },
+      "objetivo": "Voz original + subtitulos karaoke abajo + zoom lento",
+      "fit": "auto",
+      "start": 0,
+      "duration": null,
+      "speed": 1.0,
+      "mirror": false,
+      "fit_used": "crop",
+      "file": "/home/user/LTE/instagram_salida/demon_celular_v2/A_voz_original_karaoke.mp4",
+      "cover": "/home/user/LTE/instagram_salida/demon_celular_v2/A_voz_original_karaoke_portada.jpg",
+      "final_duration": 73.3,
+      "resolution": "1080x1920",
+      "size_mb": 28.24
+    },
+    {
+      "id": "B",
+      "name": "voz_jorge_pop",
+      "format": "reel",
+      "motion": "pulse",
+      "grade": "vivid",
+      "hook": {
+        "text": "Su hermana ahora es un demonio",
+        "anim": "typewriter",
+        "style": "white_outline",
+        "position": "center",
+        "seconds": 3
+      },
+      "subs": {
+        "style": "pop_word",
+        "position": "upper"
+      },
+      "narration": {
+        "mode": "tts",
+        "voice": "es-MX-JorgeNeural",
+        "rate": "+5%",
+        "segments": [
+          {
+            "start": 0.0,
+            "window": 10.7,
+            "text": "Piensa en esto: llegas a casa, tu familia fue atacada por un demonio… y la única que sigue con vida ahora también es un demonio."
+          },
+          {
+            "start": 10.7,
+            "window": 3.4,
+            "text": "Así arranca Demon Slayer."
+          },
+          {
+            "start": 14.1,
+            "window": 5.84,
+            "text": "Tanjiro Kamado es un chico noble que vive con los suyos en la montaña."
+          },
+          {
+            "start": 19.94,
+            "window": 3.54,
+            "text": "Una tarde vuelve y encuentra el desastre."
+          },
+          {
+            "start": 23.48,
+            "window": 4.12,
+            "text": "Nezuko sobrevivió, pero ya no es humana."
+          },
+          {
+            "start": 27.6,
+            "window": 6.54,
+            "text": "Ahí llega Giyu Tomioka, un cazador experto, y se da cuenta de algo único."
+          },
+          {
+            "start": 34.14,
+            "window": 3.1,
+            "text": "Nezuko conserva su corazón humano."
+          },
+          {
+            "start": 37.24,
+            "window": 6.04,
+            "text": "Tanjiro se vuelve cazador con una meta: encontrar la cura para su hermana."
+          },
+          {
+            "start": 43.28,
+            "window": 5.04,
+            "text": "Domina la técnica de respiración y conoce a Zenitsu e Inosuke."
+          },
+          {
+            "start": 48.32,
+            "window": 3.76,
+            "text": "Dos aliados tan raros como leales."
+          },
+          {
+            "start": 52.08,
+            "window": 2.98,
+            "text": "Pero hay alguien mucho peor."
+          },
+          {
+            "start": 55.06,
+            "window": 3.54,
+            "text": "Muzan Kibutsuji, el primer demonio."
+          },
+          {
+            "start": 58.6,
+            "window": 6.0,
+            "text": "Demon Slayer va más allá de las peleas: es familia, sacrificio y no rendirse."
+          },
+          {
+            "start": 64.6,
+            "window": 3.78,
+            "text": "Tanjiro jamás abandona a su hermana."
+          },
+          {
+            "start": 68.38,
+            "window": 0.5,
+            "text": "¿Y tu personaje favorito cuál es?"
+          },
+          {
+            "start": 68.88,
+            "window": 2.04,
+            "text": ""
+          },
+          {
+            "start": 70.92,
+            "window": 2.38,
+            "text": "Escríbelo en los comentarios."
+          }
+        ]
+      },
+      "objetivo": "Narracion reescrita (voz masculina) + palabra a palabra al centro",
+      "fit": "auto",
+      "start": 0,
+      "duration": null,
+      "speed": 1.0,
+      "mirror": false,
+      "fit_used": "crop",
+      "file": "/home/user/LTE/instagram_salida/demon_celular_v2/B_voz_jorge_pop.mp4",
+      "cover": "/home/user/LTE/instagram_salida/demon_celular_v2/B_voz_jorge_pop_portada.jpg",
+      "final_duration": 73.3,
+      "resolution": "1080x1920",
+      "size_mb": 36.13
+    },
+    {
+      "id": "C",
+      "name": "corto_voz_dalia_caja",
+      "format": "reel",
+      "motion": "drift",
+      "grade": "warm",
+      "start": 0,
+      "duration": 27.6,
+      "hook": {
+        "text": "Demon Slayer en 60 segundos",
+        "anim": "slide_down",
+        "style": "red_banner",
+        "position": "center",
+        "seconds": 2.5
+      },
+      "subs": {
+        "style": "box",
+        "position": "top"
+      },
+      "narration": {
+        "mode": "tts",
+        "voice": "es-MX-DaliaNeural",
+        "rate": "+0%",
+        "segments": [
+          {
+            "start": 0.0,
+            "window": 10.7,
+            "text": "¿Qué harías si un demonio destruyera a tu familia… y tu hermana, la única que sobrevivió, se transformara en uno de ellos?"
+          },
+          {
+            "start": 10.7,
+            "window": 3.4,
+            "text": "Bienvenido a Demon Slayer."
+          },
+          {
+            "start": 14.1,
+            "window": 5.84,
+            "text": "Tanjiro Kamado vivía tranquilo con su familia entre montañas nevadas."
+          },
+          {
+            "start": 19.94,
+            "window": 3.54,
+            "text": "Hasta que un día, todo cambió."
+          },
+          {
+            "start": 23.48,
+            "window": 4.12,
+            "text": "Nezuko sobrevivió… convertida en demonio."
+          },
+          {
+            "start": 27.6,
+            "window": 6.54,
+            "text": ""
+          },
+          {
+            "start": 34.14,
+            "window": 3.1,
+            "text": ""
+          },
+          {
+            "start": 37.24,
+            "window": 6.04,
+            "text": ""
+          },
+          {
+            "start": 43.28,
+            "window": 5.04,
+            "text": ""
+          },
+          {
+            "start": 48.32,
+            "window": 3.76,
+            "text": ""
+          },
+          {
+            "start": 52.08,
+            "window": 2.98,
+            "text": ""
+          },
+          {
+            "start": 55.06,
+            "window": 3.54,
+            "text": ""
+          },
+          {
+            "start": 58.6,
+            "window": 6.0,
+            "text": ""
+          },
+          {
+            "start": 64.6,
+            "window": 3.78,
+            "text": ""
+          },
+          {
+            "start": 68.38,
+            "window": 0.5,
+            "text": ""
+          },
+          {
+            "start": 68.88,
+            "window": 2.04,
+            "text": ""
+          },
+          {
+            "start": 70.92,
+            "window": 2.38,
+            "text": ""
+          }
+        ]
+      },
+      "objetivo": "Narracion reescrita (voz femenina) + caja arriba + tono calido",
+      "fit": "auto",
+      "speed": 1.0,
+      "mirror": false,
+      "fit_used": "crop",
+      "file": "/home/user/LTE/instagram_salida/demon_celular_v2/C_corto_voz_dalia_caja.mp4",
+      "cover": "/home/user/LTE/instagram_salida/demon_celular_v2/C_corto_voz_dalia_caja_portada.jpg",
+      "final_duration": 27.6,
+      "resolution": "1080x1920",
+      "size_mb": 11.22
+    },
+    {
+      "id": "D",
+      "name": "voz_alonso_neon_rapido",
+      "format": "reel",
+      "motion": "zoom_out",
+      "grade": "cool",
+      "speed": 1.1,
+      "hook": {
+        "text": "Nadie te contó esta historia así",
+        "anim": "glitch",
+        "style": "neon",
+        "position": "upper",
+        "seconds": 3
+      },
+      "subs": {
+        "style": "neon",
+        "position": "bottom"
+      },
+      "narration": {
+        "mode": "tts",
+        "voice": "es-US-AlonsoNeural",
+        "rate": "+0%",
+        "segments": [
+          {
+            "start": 0.0,
+            "window": 10.7,
+            "text": "Vuelves a casa y un demonio acabó con tu familia. La única sobreviviente, tu hermana, se convirtió en demonio. Brutal, ¿no?"
+          },
+          {
+            "start": 10.7,
+            "window": 3.4,
+            "text": "Esto es Demon Slayer."
+          },
+          {
+            "start": 14.1,
+            "window": 5.84,
+            "text": "Conoce a Tanjiro Kamado: buen corazón, vida sencilla en las montañas."
+          },
+          {
+            "start": 19.94,
+            "window": 3.54,
+            "text": "Regresa un día y lo pierde casi todo."
+          },
+          {
+            "start": 23.48,
+            "window": 4.12,
+            "text": "Le queda Nezuko, convertida en demonio."
+          },
+          {
+            "start": 27.6,
+            "window": 6.54,
+            "text": "Aparece Giyu Tomioka, cazador de élite, y nota algo que lo cambia todo."
+          },
+          {
+            "start": 34.14,
+            "window": 3.1,
+            "text": "Nezuko aún siente como humana."
+          },
+          {
+            "start": 37.24,
+            "window": 6.04,
+            "text": "Tanjiro entrena como cazador para devolverle la humanidad a su hermana."
+          },
+          {
+            "start": 43.28,
+            "window": 5.04,
+            "text": "Aprende a respirar como un guerrero y se une a Zenitsu e Inosuke."
+          },
+          {
+            "start": 48.32,
+            "window": 3.76,
+            "text": "Un trío de lo más extraño."
+          },
+          {
+            "start": 52.08,
+            "window": 2.98,
+            "text": "Y en las sombras, el gran villano:"
+          },
+          {
+            "start": 55.06,
+            "window": 3.54,
+            "text": "Muzan Kibutsuji, el primer demonio."
+          },
+          {
+            "start": 58.6,
+            "window": 6.0,
+            "text": "Esta historia no es solo acción: es familia, sacrificio y perseverancia."
+          },
+          {
+            "start": 64.6,
+            "window": 3.78,
+            "text": "Tanjiro lucha por Nezuko hasta el final."
+          },
+          {
+            "start": 68.38,
+            "window": 0.5,
+            "text": "¿Con quién te quedas?"
+          },
+          {
+            "start": 68.88,
+            "window": 2.04,
+            "text": ""
+          },
+          {
+            "start": 70.92,
+            "window": 2.38,
+            "text": "Te leo en comentarios."
+          }
+        ]
+      },
+      "objetivo": "Narracion reescrita (otra voz) + neon + x1.1 + tono frio",
+      "fit": "auto",
+      "start": 0,
+      "duration": null,
+      "mirror": false,
+      "fit_used": "crop",
+      "file": "/home/user/LTE/instagram_salida/demon_celular_v2/D_voz_alonso_neon_rapido.mp4",
+      "cover": "/home/user/LTE/instagram_salida/demon_celular_v2/D_voz_alonso_neon_rapido_portada.jpg",
+      "final_duration": 66.633,
+      "resolution": "1080x1920",
+      "size_mb": 29.67
+    },
+    {
+      "id": "E",
+      "name": "feed_voz_salome_build",
+      "format": "feed",
+      "motion": "shake",
+      "grade": "dramatic",
+      "hook": {
+        "text": "¿La conocías?",
+        "anim": "zoom_out",
+        "style": "comic",
+        "position": "top",
+        "seconds": 3
+      },
+      "subs": {
+        "style": "build",
+        "position": 0.72
+      },
+      "narration": {
+        "mode": "tts",
+        "voice": "es-CO-SalomeNeural",
+        "rate": "+0%",
+        "segments": [
+          {
+            "start": 0.0,
+            "window": 10.7,
+            "text": "Imagina perderlo todo en una sola noche: tu familia atacada por un demonio y tu hermana convertida en uno."
+          },
+          {
+            "start": 10.7,
+            "window": 3.4,
+            "text": "Así comienza Demon Slayer."
+          },
+          {
+            "start": 14.1,
+            "window": 5.84,
+            "text": "Tanjiro Kamado es un joven bondadoso que vive con su familia en la montaña."
+          },
+          {
+            "start": 19.94,
+            "window": 3.54,
+            "text": "Al volver, descubre la tragedia."
+          },
+          {
+            "start": 23.48,
+            "window": 4.12,
+            "text": "Solo Nezuko sigue viva, pero ahora es un demonio."
+          },
+          {
+            "start": 27.6,
+            "window": 6.54,
+            "text": "Giyu Tomioka, un cazador poderoso, nota algo sorprendente en ella."
+          },
+          {
+            "start": 34.14,
+            "window": 3.1,
+            "text": "Nezuko todavía siente como humana."
+          },
+          {
+            "start": 37.24,
+            "window": 6.04,
+            "text": "Tanjiro decide ser cazador para encontrar una cura y salvarla."
+          },
+          {
+            "start": 43.28,
+            "window": 5.04,
+            "text": "Aprende la respiración del agua y conoce a Zenitsu e Inosuke."
+          },
+          {
+            "start": 48.32,
+            "window": 3.76,
+            "text": "Dos compañeros muy distintos que se vuelven familia."
+          },
+          {
+            "start": 52.08,
+            "window": 2.98,
+            "text": "Pero el verdadero enemigo espera."
+          },
+          {
+            "start": 55.06,
+            "window": 3.54,
+            "text": "Muzan Kibutsuji, el primer demonio."
+          },
+          {
+            "start": 58.6,
+            "window": 6.0,
+            "text": "Demon Slayer habla de amor, de sacrificio y de nunca rendirse."
+          },
+          {
+            "start": 64.6,
+            "window": 3.78,
+            "text": "Tanjiro no se rinde por su hermana."
+          },
+          {
+            "start": 68.38,
+            "window": 0.5,
+            "text": "Y tú, ¿a quién eliges?"
+          },
+          {
+            "start": 68.88,
+            "window": 2.04,
+            "text": ""
+          },
+          {
+            "start": 70.92,
+            "window": 2.38,
+            "text": "Cuéntamelo en los comentarios."
+          }
+        ]
+      },
+      "objetivo": "Feed 4:5 + narracion reescrita + palabras que se acumulan",
+      "fit": "auto",
+      "start": 0,
+      "duration": null,
+      "speed": 1.0,
+      "mirror": false,
+      "fit_used": "crop",
+      "file": "/home/user/LTE/instagram_salida/demon_celular_v2/E_feed_voz_salome_build.mp4",
+      "cover": "/home/user/LTE/instagram_salida/demon_celular_v2/E_feed_voz_salome_build_portada.jpg",
+      "final_duration": 73.3,
+      "resolution": "1080x1350",
+      "size_mb": 21.96
+    }
+  ]
+}
